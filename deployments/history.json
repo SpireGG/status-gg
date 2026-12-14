@@ -3,6 +3,13 @@
     "service": "gopros-updater",
     "env": "staging",
     "version": "staging",
+    "sha": "cb85f7d03464e555d6d84740a036865f0c38e0aa",
+    "deployed_at": "2026-12-14T20:56:44Z"
+  },
+  {
+    "service": "gopros-updater",
+    "env": "staging",
+    "version": "staging",
     "sha": "5bfe89651768ff632168f0da6f094a5f589d870f",
     "deployed_at": "2026-12-14T20:54:36Z"
   },
@@ -54,13 +61,6 @@
     "version": "v11.2.1",
     "sha": "c30fb0d0ec3151fe0e71f6b87a174ff501a1aaeb",
     "deployed_at": "2026-12-14T00:15:29Z"
-  },
-  {
-    "service": "lolpros-api",
-    "env": "staging",
-    "version": "v11.2.1",
-    "sha": "c30fb0d0ec3151fe0e71f6b87a174ff501a1aaeb",
-    "deployed_at": "2026-12-14T00:11:40Z"
   },
   {
     "service": "gopros-updater",
