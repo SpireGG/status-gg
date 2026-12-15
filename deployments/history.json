@@ -3,6 +3,13 @@
     "service": "gopros-updater",
     "env": "staging",
     "version": "staging",
+    "sha": "fa7de6c95e1fc0e651b36ae9cd1a11de7ecee8ca",
+    "deployed_at": "2026-12-15T09:26:24Z"
+  },
+  {
+    "service": "gopros-updater",
+    "env": "staging",
+    "version": "staging",
     "sha": "575fb4288e581ba8758a6551ddde7bed7d928bf3",
     "deployed_at": "2026-12-15T09:24:16Z"
   },
@@ -61,12 +68,5 @@
     "version": "725c44e",
     "sha": "725c44e34250b0ed583acf0cbcd015dd0f06c298",
     "deployed_at": "2026-12-15T00:06:55Z"
-  },
-  {
-    "service": "gopros-updater",
-    "env": "production",
-    "version": "v2.2.0",
-    "sha": "e085cfe8b9560f38ceacbab40276be7ef631ceb5",
-    "deployed_at": "2026-12-14T23:50:00Z"
   }
 ]
