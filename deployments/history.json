@@ -2,6 +2,13 @@
   {
     "service": "site-gg",
     "env": "staging",
+    "version": "52989d3",
+    "sha": "52989d38af13aee024b27fd41861b797791ff0b7",
+    "deployed_at": "2026-12-18T09:39:27Z"
+  },
+  {
+    "service": "site-gg",
+    "env": "staging",
     "version": "3960e9c",
     "sha": "3960e9c9c3c57cb722323297da1f0713fd517e1c",
     "deployed_at": "2026-12-18T09:32:01Z"
@@ -47,13 +54,6 @@
     "version": "v11.8.0",
     "sha": "2b854090a9982193d8e871bf212a25b868a9e988",
     "deployed_at": "2026-12-16T18:04:47Z"
-  },
-  {
-    "service": "lolpros-api",
-    "env": "staging",
-    "version": "2c71022",
-    "sha": "2c710222660a0d80dc2f901d690a642925746626",
-    "deployed_at": "2026-12-16T17:57:45Z"
   },
   {
     "service": "gopros-updater",
