@@ -1,6 +1,13 @@
 [
   {
     "service": "lolpros-api",
+    "env": "staging",
+    "version": "v11.20.0",
+    "sha": "7c9ffb3a7839695171d19f340b1890d0d894dbaa",
+    "deployed_at": "2026-12-22T21:23:36Z"
+  },
+  {
+    "service": "lolpros-api",
     "env": "production",
     "version": "v11.19.1",
     "sha": "b206c0ea356a7bc70aa3affca55b99706e3973b5",
@@ -61,12 +68,5 @@
     "version": "v3.2.1",
     "sha": "f204f5956e6b47e41156f3a2507648395b1f086a",
     "deployed_at": "2026-12-22T10:47:23Z"
-  },
-  {
-    "service": "gopros-updater",
-    "env": "staging",
-    "version": "staging",
-    "sha": "f204f5956e6b47e41156f3a2507648395b1f086a",
-    "deployed_at": "2026-12-22T10:45:46Z"
   }
 ]
