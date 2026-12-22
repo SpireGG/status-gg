@@ -2,6 +2,7 @@
 
 | Service | Environment | Version | Commit | Deployed at (UTC) |
 | --- | --- | --- | --- | --- |
+| gopros-updater | production | v3.2.2 | `b736d55` | 2026-12-22T11:16:25Z |
 | gopros-updater | staging | staging | `b736d55` | 2026-12-22T11:15:53Z |
 | gopros-updater | production | v3.2.1 | `f204f59` | 2026-12-22T10:47:23Z |
 | gopros-updater | staging | staging | `f204f59` | 2026-12-22T10:45:46Z |
@@ -10,5 +11,4 @@
 | gopros-updater | staging | staging | `3e00069` | 2026-12-22T10:29:51Z |
 | lolpros-api | production | v11.17.0 | `4a254c0` | 2026-12-22T09:40:01Z |
 | lolpros-api | staging | v11.17.0 | `4a254c0` | 2026-12-22T09:34:37Z |
-| lolpros-api | production | v11.16.1 | `247b3b4` | 2026-12-22T02:08:10Z |
 | site-gg | staging | 28ebeb1 | `28ebeb1` | 2026-12-18T15:24:36Z |
