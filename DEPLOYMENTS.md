@@ -2,6 +2,7 @@
 
 | Service | Environment | Version | Commit | Deployed at (UTC) |
 | --- | --- | --- | --- | --- |
+| site-gg | staging | b7d07bd | `b7d07bd` | 2026-12-23T21:47:21Z |
 | site-gg | production | v0.44.0 | `6d67f12` | 2026-12-23T21:46:00Z |
 | gopros-updater | production | v3.5.0 | `a65eaeb` | 2026-12-23T19:26:30Z |
 | gopros-updater | staging | staging | `a65eaeb` | 2026-12-23T19:25:57Z |
@@ -10,5 +11,4 @@
 | gopros-updater | staging | staging | `c7f036a` | 2026-12-23T17:40:38Z |
 | site-gg | staging | 62bd872 | `62bd872` | 2026-12-23T17:28:41Z |
 | site-gg | production | v0.43.0 | `cbf30c2` | 2026-12-23T17:27:19Z |
-| gopros-updater | production | v3.4.0 | `d7d10b6` | 2026-12-23T14:42:51Z |
 | admin-gg | production | v1.7.0 | `a40ef31` | 2026-12-23T14:28:00Z |
