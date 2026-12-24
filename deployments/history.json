@@ -1,6 +1,13 @@
 [
   {
     "service": "site-gg",
+    "env": "staging",
+    "version": "79a21c1",
+    "sha": "79a21c1783e3d7d8606e667705a25527baba591b",
+    "deployed_at": "2026-12-24T09:10:39Z"
+  },
+  {
+    "service": "site-gg",
     "env": "production",
     "version": "v0.45.0",
     "sha": "d7b0e4f1bd55976a977d9340c23fc2140add50d9",
@@ -61,12 +68,5 @@
     "version": "b7d07bd",
     "sha": "b7d07bd773423de47e6eb63c156fd88730c67492",
     "deployed_at": "2026-12-23T21:47:21Z"
-  },
-  {
-    "service": "site-gg",
-    "env": "production",
-    "version": "v0.44.0",
-    "sha": "6d67f120a53de294407a1c3ec4344569f7d64780",
-    "deployed_at": "2026-12-23T21:46:00Z"
   }
 ]
