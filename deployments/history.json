@@ -1,5 +1,12 @@
 [
   {
+    "service": "site-gg",
+    "env": "production",
+    "version": "v0.45.0",
+    "sha": "d7b0e4f1bd55976a977d9340c23fc2140add50d9",
+    "deployed_at": "2026-12-24T09:09:09Z"
+  },
+  {
     "service": "gopros-updater",
     "env": "production",
     "version": "v3.6.0",
@@ -61,12 +68,5 @@
     "version": "v0.44.0",
     "sha": "6d67f120a53de294407a1c3ec4344569f7d64780",
     "deployed_at": "2026-12-23T21:46:00Z"
-  },
-  {
-    "service": "gopros-updater",
-    "env": "production",
-    "version": "v3.5.0",
-    "sha": "a65eaeb6f90224ed8d8ac97b81b51a1f07448482",
-    "deployed_at": "2026-12-23T19:26:30Z"
   }
 ]
